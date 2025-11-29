@@ -1,9 +1,6 @@
 [build]
-  # This command executes the 'build' script defined in your package.json (which should be 'next build')
   command = "npm run build"
-  # This is the directory Next.js outputs its final assets and functions to
   publish = ".next"
 
 [[plugins]]
-  # This ensures the Next.js runtime is always explicitly used
   package = "@netlify/plugin-nextjs"

@@ -10,19 +10,16 @@ export default function FullWidthImage({ blok }) {
   } else if (rawAsset && typeof rawAsset === 'object') {
     imageUrl = rawAsset.filename ?? rawAsset.url ?? rawAsset.full_url ?? null;
   }
-  const dimensions = {
-  width: imageUrl.split('/')[5].split('x')[0],
-  height: imageUrl.split('/')[5].split('x')[1]
-  }
   const altText = blok.alt ?? blok.Alt ?? (rawAsset && rawAsset.alt) ?? 'Image';
   return (
-    <div {...storyblokEditable(blok)}>
-      <div>
+    <div {...storyblokEditable(blok)} className="max-w-9/12 my-8 mx-auto">
+      <div className="relative overflow-hidden rounded-2xl shadow-md">
           <Image
             src={imageUrl}
             alt={altText}
-            width={dimensions.width}
-            height={dimensions.height}
+            width={1200}
+            height={900}
+            className="w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
           />
       </div>
     </div>
