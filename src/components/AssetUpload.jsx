@@ -1,11 +1,11 @@
 "use client";
 
-import React, { use, useState } from 'react';
+import { useState } from 'react';
 
 export default function AssetUploader() {
   const [file, setFile] = useState(null);
   const [status, setStatus] = useState('');
-  const [assetId,setAssetId]=useState('');
+
   const handleFileChange = (event) => {
     setFile(event.target.files[0]);
   };
@@ -59,13 +59,7 @@ export default function AssetUploader() {
           onChange={handleFileChange}
           className="text-sm"
         />
-          <label className="block text-sm mb-1">Asset id</label>
-          <input 
-            value={displayName} 
-            onChange={e => setDisplayName(e.target.value)} 
-            placeholder="display name" 
-            className="w-full px-3 py-1 border border-gray-300 rounded"
-          />
+        
         <button 
           onClick={handleUpload} 
           disabled={!file}
