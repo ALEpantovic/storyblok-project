@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@storyblok/react": "^5.4.19",
+    "@storyblok/richtext": "^3.8.2",
     "next": "^16.1.4",
     "react": "19.2.0",
     "react-dom": "19.2.0",
